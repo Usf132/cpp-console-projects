@@ -12,6 +12,7 @@ A collection of C++ console-based applications built to practice:
 
 ## 📁 Project Structure
 
+```
 cpp-console-projects/
 │
 ├── WhatsApp_Messaging_System/
@@ -48,7 +49,7 @@ cpp-console-projects/
 │   └── README.md
 │
 └── README.md
-
+```
 ---
 
 # Projects Overview
