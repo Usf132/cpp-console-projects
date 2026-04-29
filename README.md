@@ -10,6 +10,50 @@ A collection of C++ console-based applications built to practice:
 
 ---
 
+cpp-console-projects/
+│
+├── common/
+│   ├── utils.h          # Shared utilities
+│   ├── encryption.h     # For WhatsApp
+│   └── validation.h     # Input validation
+│
+├── WhatsApp_Messaging_System/
+│   ├── source.cpp
+│   ├── data/
+│   │   ├── users.dat
+│   │   └── messages/
+│   └── README.md
+│
+├── Hospital_Management_System/
+│   ├── source.cpp
+│   ├── data/
+│   │   ├── patients.dat
+│   │   ├── doctors.dat
+│   │   └── bills.dat
+│   └── README.md
+│
+├── Trie/
+│   ├── source.cpp
+│   ├── dictionary.txt   # Sample word list
+│   └── README.md
+│
+├── Image_Processing/
+│   ├── source.cpp
+│   ├── input/
+│   │   ├── sample.ppm
+│   │   └── sample.pgm
+│   └── output/
+│
+├── TicTacToe/
+│   ├── source.cpp
+│   ├── scores.txt       # High scores
+│   └── README.md
+│
+├── CMakeLists.txt       # Build system
+└── README.md
+
+---
+
 ## 📁 Projects Overview
 
 ### 1. WhatsApp Messaging System
