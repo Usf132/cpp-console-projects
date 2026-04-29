@@ -10,18 +10,15 @@ A collection of C++ console-based applications built to practice:
 
 ---
 
+## 📁 Project Structure
+
 cpp-console-projects/
-│
-├── common/
-│   ├── utils.h          # Shared utilities
-│   ├── encryption.h     # For WhatsApp
-│   └── validation.h     # Input validation
 │
 ├── WhatsApp_Messaging_System/
 │   ├── source.cpp
 │   ├── data/
 │   │   ├── users.dat
-│   │   └── messages/
+│   │   └── messages.dat
 │   └── README.md
 │
 ├── Hospital_Management_System/
@@ -34,7 +31,7 @@ cpp-console-projects/
 │
 ├── Trie/
 │   ├── source.cpp
-│   ├── dictionary.txt   # Sample word list
+│   ├── dictionary.txt
 │   └── README.md
 │
 ├── Image_Processing/
@@ -42,76 +39,106 @@ cpp-console-projects/
 │   ├── input/
 │   │   ├── sample.ppm
 │   │   └── sample.pgm
-│   └── output/
+│   ├── output/
+│   └── README.md
 │
 ├── TicTacToe/
 │   ├── source.cpp
-│   ├── scores.txt       # High scores
+│   ├── scores.txt
 │   └── README.md
 │
-├── CMakeLists.txt       # Build system
 └── README.md
 
 ---
 
-## 📁 Projects Overview
+# Projects Overview
 
-### 1. WhatsApp Messaging System
-**Concepts:** OOP, File Handling, User Management  
-**Features:**  
-- User registration and login  
-- Send/receive messages  
-- Chat history persistence  
-- Real-time-like chat simulation
+## 1) WhatsApp Messaging System
+**Concepts:** OOP, File Handling, User Authentication
 
-### 2. Hospital Management System
-**Concepts:** OOP, File Handling, Data Structures (Linked Lists/Arrays)  
-**Features:**  
-- Patient registration and record management  
-- Doctor appointment scheduling  
-- Billing system  
-- Search patient by ID/name
+### Features:
+- User registration and login
+- Send and receive messages
+- Store chat history
+- Message management system
 
-### 3. Trie Implementation
-**Concepts:** Advanced Data Structures, Recursion, String Processing  
-**Features:**  
-- Insert words  
-- Search words/prefixes  
-- Auto-complete suggestions  
-- Delete words from trie
+---
 
-### 4. Image Processing
-**Concepts:** File I/O (binary), 2D Arrays, Algorithms  
-**Features:**  
-- Read/write PGM/PPM images  
-- Grayscale conversion  
-- Brightness/contrast adjustment  
-- Basic filters (blur, edge detection)
+## 2) Hospital Management System
+**Concepts:** OOP, File Handling, Data Management
 
-### 5. Tic Tac Toe Game
-**Concepts:** 2D Arrays, Game Logic, AI basics  
-**Features:**  
-- Two-player mode  
-- Player vs Computer mode  
-- Win/draw detection  
+### Features:
+- Patient registration
+- Doctor management
+- Appointment scheduling
+- Billing system
+- Search patients by ID/name
+
+---
+
+## 3) Trie Implementation
+**Concepts:** Data Structures, Recursion, String Processing
+
+### Features:
+- Insert words
+- Search words
+- Prefix matching
+- Auto-complete suggestions
+- Delete words
+
+---
+
+## 4) Image Processing
+**Concepts:** Arrays, File I/O, Algorithms
+
+### Features:
+- Read/write PGM & PPM images
+- Grayscale conversion
+- Brightness adjustment
+- Contrast adjustment
+- Basic image filters
+
+---
+
+## 5) Tic Tac Toe Game
+**Concepts:** Game Logic, Arrays, Problem Solving
+
+### Features:
+- Two-player mode
+- Player vs computer mode
+- Win/draw detection
 - Score tracking
 
 ---
 
-## 🛠️ How to Compile & Run
+# How to Run
 
-### Prerequisites
-- C++ compiler (g++, clang++, or MSVC)
-- Make (optional)
+Clone the repository:
 
-### Compile Individual Project
 ```bash
-# Navigate to project directory
+git clone https://github.com/yourusername/cpp-console-projects.git
+```
+
+Navigate to any project:
+
+```bash
 cd WhatsApp_Messaging_System
+```
 
-# Compile
-g++ source.cpp -o whatsapp.exe
+Compile:
 
-# Run
-./whatsapp.exe   # Linux/Mac
-whatsapp.exe     # Windows
+```bash
+g++ source.cpp -o app
+```
+
+Run:
+
+```bash
+./app
+```
+
+---
+
+# Purpose
+
+These projects were built as part of my journey to improve my C++ programming skills by building practical applications instead of only solving theoretical problems.
